@@ -1,0 +1,17 @@
+build/
+dist/
+libs/
+.vs/
+.vscode/
+*.user
+*.log
+# Los samples no van en el repositorio: vienen en el zip de cada versión o se generan con NovaForge
+samples/
+*.wav
+*.mp3
+*.flac
+*.aif
+*.aiff
+# Herramienta privada del autor (importa sus librerías con licencia de uso personal)
+tools/Importer.cpp
+build.local.bat

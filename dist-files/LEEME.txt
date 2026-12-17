@@ -1,0 +1,28 @@
+NOVA SYNTH 0.1.0 beta  ·  Deejaymore  ·  https://bitymas.es
+==========================================================
+
+Sinte VST3 para house, tech house y dance (Windows 64 bits).
+Versión en pruebas: si encuentras un fallo, escribe a contacto@bitymas.es
+
+INSTALACIÓN
+-----------
+1. Copia la carpeta "Nova Synth.vst3" en:
+      C:\Program Files\Common Files\VST3
+2. Copia la carpeta "Samples" dentro de:
+      Documentos\Nova Synth\
+   (crea la carpeta "Nova Synth" si no existe). Debe quedar:
+      Documentos\Nova Synth\Samples\Piano, Keys, Organ, Vocal
+3. Abre tu DAW (Ableton Live, FL Studio, Reaper...) y vuelve a buscar plugins.
+   Nova Synth aparece en Instrumentos > Deejaymore.
+
+También puedes abrir "Nova Synth.exe" para tocarlo sin DAW.
+
+TUS PROPIOS SAMPLES
+-------------------
+Puedes añadir tus sonidos: crea una carpeta en Documentos\Nova Synth\Samples\<Categoría>\<Nombre>
+y pon dentro WAV, AIFF o FLAC con la nota en el nombre (por ejemplo "C3.wav" o "060.wav").
+Cierra y vuelve a abrir la ventana de Nova Synth y aparecerán en el selector de samples.
+
+LICENCIAS
+---------
+Ver LICENCIA-SAMPLES.txt. Los pianos usan el Salamander Grand Piano de Alexander Holm (CC-BY 3.0).
